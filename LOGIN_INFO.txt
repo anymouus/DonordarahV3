@@ -1,0 +1,15 @@
+INFORMASI LOGIN SISTEM BLOODLINK
+
+Untuk mengakses sistem sebagai petugas/admin, Anda dapat menggunakan kredensial berikut:
+
+=== Akses Administrator ===
+Username : admin
+Password : admin
+(Hak Akses: Penuh, termasuk mengelola data pendaftar, jadwal, notifikasi, kuesioner, dan manajemen user)
+
+=== Akses Staff ===
+Username : staff
+Password : staff
+(Hak Akses: Terbatas)
+
+Note: Informasi ini hanya untuk keperluan development/testing. Saat masuk ke production, sangat disarankan untuk mengubah password atau membuat user baru dari panel Administrator.

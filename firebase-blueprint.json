@@ -1,0 +1,88 @@
+{
+  "collections": {
+    "users": {
+      "fields": {
+        "id": { "type": "string" },
+        "username": { "type": "string" },
+        "password": { "type": "string" },
+        "role": { "type": "string" },
+        "name": { "type": "string" }
+      }
+    },
+    "donors": {
+      "fields": {
+        "id": { "type": "string" },
+        "nik": { "type": "string" },
+        "fullName": { "type": "string" },
+        "gender": { "type": "string" },
+        "birthDate": { "type": "string" },
+        "age": { "type": "number" },
+        "bloodType": { "type": "string" },
+        "rhesus": { "type": "string" },
+        "weight": { "type": "number" },
+        "phone": { "type": "string" },
+        "email": { "type": "string" },
+        "address": { "type": "string" },
+        "isHealthy": { "type": "boolean" },
+        "noTattooRecent": { "type": "boolean" },
+        "noAntibiotics": { "type": "boolean" },
+        "noRecentSurgery": { "type": "boolean" },
+        "hasDonatedBefore": { "type": "boolean" },
+        "medicalHistory": { "type": "string" },
+        "scheduleId": { "type": "string" },
+        "status": { "type": "string" },
+        "registrationDate": { "type": "string" },
+        "queueNumber": { "type": "number" },
+        "rejectionReason": { "type": "string" },
+        "questionnaireAnswers": { "type": "map" }
+      }
+    },
+    "schedules": {
+      "fields": {
+        "id": { "type": "string" },
+        "date": { "type": "string" },
+        "timeStart": { "type": "string" },
+        "timeEnd": { "type": "string" },
+        "quota": { "type": "number" },
+        "campaignDetails": { "type": "string" },
+        "isHoliday": { "type": "boolean" },
+        "holidayName": { "type": "string" }
+      }
+    },
+    "questions": {
+      "fields": {
+        "id": { "type": "string" },
+        "text": { "type": "string" },
+        "expectedAnswer": { "type": "string" },
+        "isActive": { "type": "boolean" }
+      }
+    },
+    "operationalConfig": {
+      "fields": {
+        "dailyQuota": { "type": "number" },
+        "openDays": { "type": "array" },
+        "openTime": { "type": "string" },
+        "closeTime": { "type": "string" },
+        "fridayOpenTime": { "type": "string" },
+        "fridayCloseTime": { "type": "string" },
+        "saturdayOpenTime": { "type": "string" },
+        "saturdayCloseTime": { "type": "string" },
+        "sundayOpenTime": { "type": "string" },
+        "sundayCloseTime": { "type": "string" },
+        "holidays": { "type": "array" },
+        "customDeclarationStatement": { "type": "string" },
+        "isQuestionnaireEnabled": { "type": "boolean" }
+      }
+    },
+    "notifications": {
+      "fields": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "date": { "type": "string" },
+        "target": { "type": "string" },
+        "isActive": { "type": "boolean" }
+      }
+    }
+  }
+}

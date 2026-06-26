@@ -1,0 +1,6 @@
+{
+  "name": "Bloodlink - Sistem Donor Darah",
+  "description": "Sistem daftar mandiri donor darah berbasis web, dengan jadwal real-time dan notifikasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
